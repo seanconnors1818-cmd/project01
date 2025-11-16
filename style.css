@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, main, section, footer {
+    padding: 20px;
+}
+
+header {
+    background: #eee;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    background: #ddd;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+.candidate {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 15px 0;
+    max-width: 300px;
+}
+
+.candidate img {
+    width: 100%;
+    height: auto;
+}
+
+/* Party colors */
+.democrat {
+    color: #0066ff;
+}
+
+.republican {
+    color: #ff0000;
+}
+
+
+footer {
+    background: #eee;
+    text-align: center;
+    margin-top: 30px;
+}
